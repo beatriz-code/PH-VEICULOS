@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard PH Veículos</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="min-h-screen bg-slate-50 p-4 md:p-8 font-sans text-slate-800">
+
+    <!-- Cabeçalho -->
+    <header class="mb-8 flex flex-col md:flex-row md:justify-between md:items-end gap-4">
+        <div>
+            <div class="flex items-center gap-3 mb-2">
+                <h1 class="text-3xl font-bold text-slate-900">Dashboard Estratégico</h1>
+                <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">
+                    PH Veículos
+                </span>
+            </div>
+            <p class="text-slate-500">
+                Proprietário: <span class="font-medium text-slate-700">Pedro Henrique Campos</span> | 
+                Operação: <span class="font-medium text-slate-700">Caio</span>
+            </p>
+        </div>
+        <div class="bg-white border border-slate-200 px-4 py-2 rounded-lg flex items-center gap-2 shadow-sm text-sm font-medium text-slate-600">
+            <i data-lucide="calendar" class="w-4 h-4 text-blue-600"></i>
+            <span>Atualizado: Abril 2026</span>
+        </div>
+    </header>
+
+    <!-- KPIs Principais -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+        
+        <!-- KPI 1 -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 flex flex-col relative overflow-hidden">
+            <div class="flex justify-between items-start mb-4">
+                <div class="p-3 rounded-xl bg-emerald-100 text-emerald-600">
+                    <i data-lucide="trending-up" class="w-6 h-6"></i>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-slate-500 text-sm font-medium mb-1">Vendas Mensais</h3>
+                <div class="text-2xl font-bold text-slate-800">6</div>
+                <p class="text-xs text-slate-500 mt-1 font-medium bg-slate-50 inline-block px-2 py-1 rounded">Meta: 15 carros/mês</p>
+            </div>
+            <div class="absolute bottom-0 left-0 w-full h-1 bg-slate-100">
+                <div class="h-full bg-emerald-500" style="width: 40%"></div>
+            </div>
+        </div>
+
+        <!-- KPI 2 -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 flex flex-col relative overflow-hidden">
+            <div class="flex justify-between items-start mb-4">
+                <div class="p-3 rounded-xl bg-blue-100 text-blue-600">
+                    <i data-lucide="car" class="w-6 h-6"></i>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-slate-500 text-sm font-medium mb-1">Estoque</h3>
+                <div class="text-2xl font-bold text-slate-800">21</div>
+                <p class="text-xs text-slate-500 mt-1 font-medium bg-slate-50 inline-block px-2 py-1 rounded">Alvo de Expansão: 40</p>
+            </div>
+            <div class="absolute bottom-0 left-0 w-full h-1 bg-slate-100">
+                <div class="h-full bg-blue-500" style="width: 52%"></div>
+            </div>
+        </div>
+
+        <!-- KPI 3 -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 flex flex-col relative overflow-hidden">
+            <div class="flex justify-between items-start mb-4">
+                <div class="p-3 rounded-xl bg-violet-100 text-violet-600">
+                    <i data-lucide="dollar-sign" class="w-6 h-6"></i>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-slate-500 text-sm font-medium mb-1">TKM Estimado</h3>
+                <div class="text-2xl font-bold text-slate-800">R$ 12k</div>
+                <p class="text-xs text-slate-500 mt-1 font-medium bg-slate-50 inline-block px-2 py-1 rounded">Por veículo vendido</p>
+            </div>
+        </div>
+
+        <!-- KPI 4 -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 flex flex-col relative overflow-hidden">
+            <div class="flex justify-between items-start mb-4">
+                <div class="p-3 rounded-xl bg-orange-100 text-orange-600">
+                    <i data-lucide="users" class="w-6 h-6"></i>
+                </div>
+                <span class="flex h-3 w-3 relative">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-orange-500"></span>
+                </span>
+            </div>
+            <div>
+                <h3 class="text-slate-500 text-sm font-medium mb-1">Fluxo de Leads</h3>
+                <div class="text-2xl font-bold text-slate-800">Baixo</div>
+                <p class="text-xs text-slate-500 mt-1 font-medium bg-slate-50 inline-block px-2 py-1 rounded">Apenas OLX / Mktplace</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- Coluna Esquerda: Diagnóstico PPL -->
+        <div class="lg:col-span-1 space-y-8">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
+                <div class="flex items-center gap-2 mb-6">
+                    <i data-lucide="bar-chart-3" class="w-6 h-6 text-indigo-600"></i>
+                    <h2 class="text-xl font-bold text-slate-800">Diagnóstico PPL</h2>
+                </div>
+                
+                <div class="space-y-5">
+                    <!-- Progress 1 -->
+                    <div>
+                        <div class="flex justify-between mb-1.5">
+                            <span class="text-sm font-semibold text-slate-700">Marketing e Canais</span>
+                            <span class="text-sm font-bold text-slate-900">2.9 / 10</span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+                            <div class="h-full rounded-full bg-red-500 transition-all duration-500" style="width: 29%"></div>
+                        </div>
+                    </div>
+                    <!-- Progress 2 -->
+                    <div>
+                        <div class="flex justify-between mb-1.5">
+                            <span class="text-sm font-semibold text-slate-700">Comercial e Pré-vendas</span>
+                            <span class="text-sm font-bold text-slate-900">3.3 / 10</span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+                            <div class="h-full rounded-full bg-red-500 transition-all duration-500" style="width: 33%"></div>
+                        </div>
+                    </div>
+                    <!-- Progress 3 -->
+                    <div>
+                        <div class="flex justify-between mb-1.5">
+                            <span class="text-sm font-semibold text-slate-700">Administrativo/Financeiro</span>
+                            <span class="text-sm font-bold text-slate-900">5.0 / 10</span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+                            <div class="h-full rounded-full bg-amber-500 transition-all duration-500" style="width: 50%"></div>
+                        </div>
+                    </div>
+                    <!-- Progress 4 -->
+                    <div>
+                        <div class="flex justify-between mb-1.5">
+                            <span class="text-sm font-semibold text-slate-700">Operacional</span>
+                            <span class="text-sm font-bold text-slate-900">6.3 / 10</span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+                            <div class="h-full rounded-full bg-emerald-500 transition-all duration-500" style="width: 63%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6 pt-6 border-t border-slate-100">
+                    <h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-3">Pontos Críticos (Nota Zero)</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm text-red-600 bg-red-50/50 p-2 rounded-lg border border-red-100">
+                            <i data-lucide="alert-circle" class="w-4 h-4 shrink-0"></i>
+                            <span class="font-medium">Sem tráfego pago ativo</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-red-600 bg-red-50/50 p-2 rounded-lg border border-red-100">
+                            <i data-lucide="alert-circle" class="w-4 h-4 shrink-0"></i>
+                            <span class="font-medium">Sem rotina de Pós-Vendas (48h)</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-red-600 bg-red-50/50 p-2 rounded-lg border border-red-100">
+                            <i data-lucide="alert-circle" class="w-4 h-4 shrink-0"></i>
+                            <span class="font-medium">Sem metas/reuniões comerciais</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Destaques Positivos -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
+                <h2 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <i data-lucide="shield-check" class="w-5 h-5 text-emerald-500"></i>
+                    Pontos Fortes
+                </h2>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-2 text-sm text-slate-600">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i>
+                        <span><strong>Preparação de veículos (Nota 9):</strong> Inspeção e higienização excelentes.</span>
+                    </li>
+                    <li class="flex items-start gap-2 text-sm text-slate-600">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i>
+                        <span><strong>Prazos (Nota 10):</strong> Controle perfeito de orçamentos e prazos legais (30 dias).</span>
+                    </li>
+                    <li class="flex items-start gap-2 text-sm text-slate-600">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i>
+                        <span><strong>Controle de Custos (Nota 9):</strong> Boa fiscalização das despesas e margens.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Coluna Direita: Plano de Ação & Estratégia -->
+        <div class="lg:col-span-2 space-y-8">
+            
+            <!-- Alerta Estratégico -->
+            <div class="bg-amber-50 border border-amber-200 rounded-2xl p-5 flex items-start gap-4">
+                <i data-lucide="alert-circle" class="w-6 h-6 text-amber-600 shrink-0 mt-0.5"></i>
+                <div>
+                    <h3 class="font-bold text-amber-900 mb-1">Desafio Principal: Conversão e Crédito</h3>
+                    <p class="text-sm text-amber-800 leading-relaxed">
+                        A loja possui alto fluxo presencial por estar em um shopping, mas sofre com aprovação de crédito devido ao <strong>CNPJ novo</strong>. 
+                        Ação prioritária: Uso intensivo da <strong>IA Gideão</strong> para criar roteiros de abordagem rápida e contorno de objeções financeiras.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Plano de Ação (Roadmap) -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
+                <h2 class="text-xl font-bold text-slate-800 mb-6 flex items-center gap-2">
+                    <i data-lucide="target" class="w-6 h-6 text-blue-600"></i>
+                    Plano de Decolagem (Próximos Passos)
+                </h2>
+
+                <div class="space-y-4">
+                    
+                    <!-- Tarefa 1 (A que selecionou) -->
+                    <div class="p-4 rounded-xl border flex gap-4 bg-slate-50 border-slate-200 text-slate-600">
+                        <div class="mt-1 shrink-0">
+                            <i data-lucide="play-circle" class="w-6 h-6 opacity-80"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="font-bold text-slate-900 text-sm mb-1">Concluir Trilha 'Preparando para Decolar'</h4>
+                            <p class="text-xs text-slate-600 mb-3 leading-relaxed">Toda a equipe deve concluir os conteúdos das trilhas de Marketing, Operacional, Comercial e Adm/Fin.</p>
+                            <div class="flex flex-wrap gap-3 text-xs font-medium">
+                                <span class="flex items-center gap-1 bg-white/60 px-2 py-1 rounded shadow-sm border border-black/5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i> Até 20 de Abril
+                                </span>
+                                <span class="flex items-center gap-1 bg-white/60 px-2 py-1 rounded shadow-sm border border-black/5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i> Equipe PH
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tarefa 2 -->
+                    <div class="p-4 rounded-xl border flex gap-4 bg-blue-50 border-blue-100 text-blue-700">
+                        <div class="mt-1 shrink-0">
+                            <i data-lucide="smartphone" class="w-6 h-6 opacity-80"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="font-bold text-slate-900 text-sm mb-1">Análise de Instagram com Especialista</h4>
+                            <p class="text-xs text-slate-600 mb-3 leading-relaxed">Reunião focada em melhorar a produção de conteúdo, vídeos curtos e captação de leads orgânicos.</p>
+                            <div class="flex flex-wrap gap-3 text-xs font-medium">
+                                <span class="flex items-center gap-1 bg-white/60 px-2 py-1 rounded shadow-sm border border-black/5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i> 09 de Abril, 14:00
+                                </span>
+                                <span class="flex items-center gap-1 bg-white/60 px-2 py-1 rounded shadow-sm border border-black/5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i> Ana Carolina
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tarefa 3 -->
+                    <div class="p-4 rounded-xl border flex gap-4 bg-amber-50 border-amber-100 text-amber-700">
+                        <div class="mt-1 shrink-0">
+                            <i data-lucide="megaphone" class="w-6 h-6 opacity-80"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="font-bold text-slate-900 text-sm mb-1">Estruturação de Tráfego Pago</h4>
+                            <p class="text-xs text-slate-600 mb-3 leading-relaxed">Conectar o responsável pelo marketing (3x/semana) ao Plantão de Tráfego G30. Sair da dependência exclusiva de OLX.</p>
+                            <div class="flex flex-wrap gap-3 text-xs font-medium">
+                                <span class="flex items-center gap-1 bg-white/60 px-2 py-1 rounded shadow-sm border border-black/5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i> Imediato
+                                </span>
+                                <span class="flex items-center gap-1 bg-white/60 px-2 py-1 rounded shadow-sm border border-black/5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i> Beatriz / Wley
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarefa 4 -->
+                    <div class="p-4 rounded-xl border flex gap-4 bg-slate-50 border-slate-200 text-slate-600">
+                        <div class="mt-1 shrink-0">
+                            <i data-lucide="users" class="w-6 h-6 opacity-80"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="font-bold text-slate-900 text-sm mb-1">Estruturação de Rotina de Pós-Venda</h4>
+                            <p class="text-xs text-slate-600 mb-3 leading-relaxed">Implementar contato 48h após a venda para garantir satisfação e coletar vídeos de prova social (vídeo de bolinha).</p>
+                            <div class="flex flex-wrap gap-3 text-xs font-medium">
+                                <span class="flex items-center gap-1 bg-white/60 px-2 py-1 rounded shadow-sm border border-black/5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i> Curto Prazo
+                                </span>
+                                <span class="flex items-center gap-1 bg-white/60 px-2 py-1 rounded shadow-sm border border-black/5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i> Caio
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Inicializar ícones do Lucide -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
